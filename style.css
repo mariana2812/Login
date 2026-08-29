@@ -4,15 +4,71 @@
     box-sizing: border-box;
 }
 
+:root{
+    --cor-fundo: #ffff;
+    --cor-divTras: #000000;
+
+}
+
 main {
     display: flex;
     justify-content: center;
-    
+    height: 100vh;
+    align-items: center;
+    background-color: var(--cor-fundo);
 }
 
 form {
     display: flex;
     align-items: center;
     flex-direction: column;
+    padding: 24px;
+    gap: 16px;
+    border-radius: 0px 15px 15px 0px;
+    border: none; 
+    box-shadow: 0px 0px 15px 5px rgba(80, 70, 70, 0.5);
+    height: 900px;
+    width: 990px;
+}
+
+form h1 {
+    display: flex;
+    padding: 120px;
+    font-size: 50px;
+}
+
+form div input{
+    font-size: 15px;
+    height: 50px;
+    width: 580px;;
+}
+
+#tras {
+    background-color: var(--cor-divTras);
+    border-radius: 15px 0px 0px 15px;
+    border: none; 
+    box-shadow: 0px 0px 15px 5px rgba(80, 70, 70, 0.5); 
+    height: 900px;   
+    width: 590px;
+    display: flex;
+    align-items: center;
     justify-content: center;
+    flex-direction: column;
+}
+
+#tras h1 {
+    color: var(--cor-fundo);
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+#botaoEntrar {
+    right: 6px;
+    bottom: 0;
+    background: transparent;
+    color: var(--cor-fundo);
+    padding: 16px;
 }
