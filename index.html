@@ -1,46 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro</title>
-    <link rel="stylesheet" href="style.css">
-
+    <title>Home | InfoBank</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+    <header>
+        <button id="botaoSair" type="button">Sair</button>
+    </header>
+
     <main>
-        <div id="tras">
-            <h1>Bem-vindo de Volta</h1>
-
-            <button id="botaoEntrar" type="submit">Entrar</button>
-
-        </div>
-    <form>
-        <h1>Crie a sua conta</h1>
-        
-        <div>
-            <input placeholder="Nome" type="text" id="nome">
-        </div>
-
-        <div>
-            <input placeholder="Cargo" type="text" id="cargo">
-        </div>
-    
-    <div>
-        <input placeholder="Email" type="email" id="email">
-    </div>
-
-    <div>
-        <input placeholder="Senha" type="password" id="senha">
-    </div>
-    
-    <button type="submit">Cadastrar</button>
-    </form>
-
-        <div id="container-lista">
-            <ul id="lista-funcionarios"></ul>
-        </div>
+        <section class="card">
+            <div class="icone" aria-hidden="true">&#10003;</div>
+                <p class="etiqueta">&Aacute;rea do usu&aacute;rio</p>
+                <div class="dados">
+                <div>
+                    <span>Nome</span>
+                    <strong id="nomeUsuario">-</strong>
+                </div>
+                <div>
+                    <span>E-mail</span>
+                    <strong id="emailUsuario">-</strong>
+                </div>
+            </div>
+        </section>
     </main>
-     <script src="./script.js" defer></script>
+
+    <script src="./script.js"></script>
 </body>
 </html>

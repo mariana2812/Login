@@ -1,14 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>home</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="../login.css">
-    <link rel="stylesheet" href="../home/home.css">
+    <title>Home</title>
+    <link rel="stylesheet" href="./home.css">
 </head>
 <body>
-    
+    <header>
+        <h2>Dashboard</h2>
+        <button id="botaoSair" type="button">Sair</button>
+    </header>
+
+    <main>
+        <section class="card">
+            <div class="icone" aria-hidden="true">&#10003;</div>
+            <h1 id="boasVindas">Bem-vindo</h1>
+            <p>Voc&ecirc; est&aacute; conectado ao sistema.</p>
+
+            <div class="dados">
+                <div>
+                    <span>Nome</span>
+                    <strong id="nomeUsuario">-</strong>
+                </div>
+                <div>
+                    <span>E-mail</span>
+                    <strong id="emailUsuario">-</strong>
+                </div>
+                <div>
+                    <span>Status</span>
+                    <strong>Ativo</strong>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="./home.js"></script>
 </body>
 </html>

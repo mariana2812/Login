@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | InfoBank</title>
+    <link rel="stylesheet" href="./register.css">
+</head>
+<body>
+    <main>
+        <section class="container">
+            <div id="tras">
+                <div class="lateral">
+                    <h1>Bem-vindo<br>de volta!</h1>
+                    <p>Acesse sua conta agora<br>mesmo.</p>
+                    <button id="botaoEntrar" type="button">Entrar</button>
+                </div>
+
+            </div>
+
+            <form>
+                <h1>Crie sua conta</h1>
+                <p class="subtitulo">Preencha os seus dados</p>
+
+                <div class="campos">
+                    <input
+                        type="text"
+                        id="nome"
+                        placeholder="Nome"
+                        autocomplete="name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="E-mail"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <div class="senha">
+                        <input
+                            type="password"
+                            id="senha"
+                            placeholder="Senha"
+                            minlength="4"
+                            autocomplete="new-password"
+                            required
+                        >
+                        <button id="show" type="button">Ver</button>
+                    </div>
+                </div>
+
+                <button class="principal" type="submit">Cadastrar</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="./register.js"></script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --preto: #050505;
+    --branco: #ffffff;
+    --fundo-pagina: #ededed;
+    --fundo-formulario: #fffafb;
+    --campo: #f0eaec;
+    --cinza: #a49da0;
+    --texto: #171516;
+    --texto-lateral: #dedadd;
+    --texto-modal: #716b6d;
+    --borda-foco: #777777;
+    --sombra-container: #00000033;
+    --fundo-modal: #000000a6;
+    --sombra-modal: #00000040;
+    --sombra-toast: #0000004d;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--fundo-pagina);
+    color: var(--texto);
+    font-family: Arial, sans-serif;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+main {
+    min-height: 100vh;
+    padding: 22px;
+    display: grid;
+    place-items: center;
+}
+
+.container {
+    width: min(850px, 100%);
+    min-height: 485px;
+    border-radius: 6px;
+    background: var(--fundo-formulario);
+    box-shadow: 0 8px 18px var(--sombra-container);
+    display: flex;
+    overflow: hidden;
+}
+
+#tras {
+    position: relative;
+    width: 34%;
+    padding: 0 66px;
+    background: var(--preto);
+    color: var(--branco);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.lateral {
+    width: 100%;
+}
+
+#tras h1 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    line-height: 1.05;
+}
+
+#tras p {
+    color: var(--texto-lateral);
+    font-size: 9px;
+    line-height: 1.45;
+}
+
+#botaoCadastro,
+#botaoEntrar {
+    min-width: 118px;
+    margin-top: 27px;
+    padding: 11px 20px;
+    border: 1px solid var(--branco);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--branco);
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: 0.2s;
+}
+
+#botaoCadastro:hover,
+#botaoEntrar:hover {
+    background: var(--branco);
+    color: var(--preto);
+}
+
+form {
+    width: 66%;
+    padding: 58px 88px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form h1 {
+    margin-bottom: 6px;
+    font-size: 25px;
+}
+
+.subtitulo {
+    margin-bottom: 37px;
+    color: var(--cinza);
+    font-size: 10px;
+}
+
+.campos {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.campos input {
+    width: 100%;
+    height: 48px;
+    padding: 0 22px;
+    border: 1px solid transparent;
+    background: var(--campo);
+    outline: none;
+    font-size: 11px;
+}
+
+.campos input:focus {
+    border-color: var(--borda-foco);
+    background: var(--branco);
+}
+
+.senha {
+    position: relative;
+}
+
+.senha input {
+    padding-right: 75px;
+}
+
+#show {
+    position: absolute;
+    top: 17px;
+    right: 16px;
+    border: 0;
+    background: transparent;
+    font-size: 10px;
+}
+
+.principal {
+    min-width: 158px;
+    margin-top: 35px;
+    padding: 12px 30px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--preto);
+    color: var(--branco);
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: transform 0.2s;
+}
+
+.principal:hover {
+    transform: scale(1.03);
+}
+
+.wrapper {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    padding: 20px;
+    background: var(--fundo-modal);
+    display: grid;
+    place-items: center;
+    animation: aparecer 0.2s ease;
+}
+
+.modal {
+    position: relative;
+    width: min(360px, 100%);
+    padding: 42px 32px 30px;
+    border-radius: 10px;
+    background: var(--branco);
+    box-shadow: 0 18px 45px var(--sombra-modal);
+    text-align: center;
+    animation: subir 0.25s ease;
+}
+
+.modal-icone {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: var(--preto);
+    color: var(--branco);
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.modal h2 {
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.modal p {
+    color: var(--texto-modal);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.modal button {
+    margin-top: 24px;
+    padding: 11px 25px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--preto);
+    color: var(--branco);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.toast {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 11;
+    padding: 15px 24px;
+    background: var(--preto);
+    color: var(--branco);
+    box-shadow: 0 8px 25px var(--sombra-toast);
+    font-size: 12px;
+    animation: subir 0.25s ease;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes subir {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 720px) {
+    main {
+        padding: 0;
+    }
+
+    .container {
+        min-height: 100vh;
+        border-radius: 0;
+        flex-direction: column;
+    }
+
+    #tras,
+    form {
+        width: 100%;
+    }
+
+    #tras {
+        min-height: 290px;
+        padding: 36px;
+    }
+
+    form {
+        padding: 48px 26px;
+    }
+}

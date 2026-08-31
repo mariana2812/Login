@@ -1,14 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>login</title>
-    <link rel="stylesheet" href="../style.css">
+    <title>Login</title>
     <link rel="stylesheet" href="./login.css">
-    <link rel="stylesheet" href="./home/home.css">
 </head>
 <body>
-    
+    <main>
+        <section class="container">
+            <div id="tras">
+                <div class="lateral">
+                    <h1>Novo por<br>aqui?</h1>
+                    <p>Crie sua conta para acessar<br>o sistema.</p>
+                    <button id="botaoCadastro" type="button">Cadastre-se</button>
+                </div>
+
+            </div>
+
+            <form>
+                <h1>Entrar</h1>
+                <p class="subtitulo">Entre com os seus dados cadastrados</p>
+
+                <div class="campos">
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="E-mail"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <div class="senha">
+                        <input
+                            type="password"
+                            id="senha"
+                            placeholder="Senha"
+                            autocomplete="current-password"
+                            required
+                        >
+                        <button id="show" type="button">Ver</button>
+                    </div>
+                </div>
+
+                <button class="principal" type="submit">Entrar</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="./login.js"></script>
 </body>
 </html>
